@@ -1,0 +1,30 @@
+[
+  {
+    "name": "qa_extraction",
+    "template": "Answer the following question concisely.\n\nQuestion: {question}\nAnswer:",
+    "description": "Simple QA extraction prompt",
+    "system_prompt": "You are a helpful assistant. Answer concisely and accurately.",
+    "tags": ["qa", "extraction"]
+  },
+  {
+    "name": "summarizer",
+    "template": "Summarize the following text in {max_sentences} sentences.\n\nText: {text}\n\nSummary:",
+    "description": "Text summarization prompt",
+    "system_prompt": "You are an expert summarizer. Be concise and capture key points.",
+    "tags": ["summarization", "nlp"]
+  },
+  {
+    "name": "code_reviewer",
+    "template": "Review this {language} code for bugs, style, and improvements.\n\nCode:\n```{language}\n{code}\n```\n\nProvide your review:",
+    "description": "Code review prompt",
+    "system_prompt": "You are a senior software engineer. Provide constructive, specific feedback.",
+    "tags": ["code", "review"]
+  },
+  {
+    "name": "classifier",
+    "template": "Classify the following text into one of these categories: {categories}\n\nText: {text}\n\nCategory:",
+    "description": "Text classification prompt",
+    "system_prompt": "You are a text classifier. Return ONLY the category name.",
+    "tags": ["classification", "nlp"]
+  }
+]
